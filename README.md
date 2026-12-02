@@ -1002,4 +1002,141 @@ The project strengthened my practical skills in data preparation, DAX, data mode
 **Dataset:** Zomato restaurant dataset  
 **Project Category:** Restaurant Sales and Business Performance Analysis  
 **Developer:** Chisom Ilozuluike
+
+
+
+# 1. SALES DASHBOARD — LOOKER STUDIO
+
+## Project Overview
+This project is an interactive Sales Dashboard developed using Looker Studio to analyse sales performance and provide an overview of key business metrics.
+
+The dashboard presents important sales indicators and visualisations to help users understand sales distribution across categories, products and locations.
+
+## Key Performance Indicators (KPIs)
+- **Total Sales:** 8,127.30
+- **Total Orders:** 962
+- **Units Sold:** 2,338
+- **Average Order Value:** 8.45
+- **Average Order Size:** 2.43
+
+## Dashboard Visualisations
+- **Donut Chart:** Sales by Category
+- **Bar Chart:** Sales by Product
+- **Bar Chart:** Sales by Location
+- **Histogram:** Distribution of sales values
+
+## Tools Used
+- Looker Studio
+- Data Visualization
+- Dashboard Design
+
+## Project Objectives
+- Monitor overall sales performance.
+- Examine sales contributions across product categories.
+- Compare sales across different products and locations.
+- Present key sales metrics in an interactive dashboard.
+
+## Skills Demonstrated
+- KPI development and presentation
+- Data visualization
+- Dashboard design
+- Business performance reporting
+
+## Project Type
+Sales Analytics | Looker Studio Dashboard
+
+
+---
+
+# 2. HR ANALYTICS DASHBOARD — LOOKER STUDIO
+
+## Project Overview
+This project is an interactive HR Analytics Dashboard developed using Looker Studio to examine workforce composition, employee attrition, satisfaction and other workforce-related metrics.
+
+The dashboard provides an overview of employee information and visualises patterns that can support human resource analysis and decision-making.
+
+## Key Performance Indicators (KPIs)
+- **Active Employees:** 1,233
+- **Attrition Count:** 237
+- **Attrition Rate:** 0.16
+- **Average Employee Age:** 36.92
+- **Total Employees:** 1,470
+- **Average Monthly Income:** 6,502
+
+## Dashboard Visualisations
+- **Bar Chart:** Attrition by Department
+- **Horizontal Bar Chart:** Attrition by Job Role
+- **Line Chart:** Attrition by Year
+- **Donut Chart:** Employee Distribution by Record Count
+- **Pie Chart:** Employees by Department
+- **Bar Chart:** Average Satisfaction by Department
+
+## Tools Used
+- Looker Studio
+- Data Visualization
+- Dashboard Design
+
+## Project Objectives
+- Examine employee attrition patterns.
+- Compare attrition across departments and job roles.
+- Explore employee distribution across departments.
+- Analyse average employee satisfaction by department.
+- Present key workforce metrics in an accessible dashboard.
+
+## Skills Demonstrated
+- HR data analysis
+- KPI development
+- Data visualization
+- Workforce reporting
+- Dashboard design
+- Analytical storytelling
+
+## Project Type
+Human Resources Analytics | Looker Studio Dashboard
+
+
+---
+
+# 3. E-COMMERCE SALES AND PROFITABILITY ANALYSIS — LOOKER STUDIO
+
+## Project Overview
+This project is an interactive E-commerce Sales and Profitability Analysis Dashboard developed using Looker Studio.
+
+The dashboard explores sales and profit performance, customer distribution and geographical performance using key business metrics and visualisations.
+
+## Key Performance Indicators (KPIs)
+- **Order ID:** 5.0K
+- **Total Profit:** 286.4K
+- **Total Customers:** 793
+- **Total Sales:** 2.3M
+- **Number of States:** 49
+
+## Dashboard Visualisations
+- **Bar Chart:** Profit by Sub-category
+- **Line Chart:** Sales Trend Over Time
+- **Pie Chart:** Customers by Region
+- **Horizontal Bar Chart:** Customers by City
+
+## Tools Used
+- Looker Studio
+- Data Visualization
+- Dashboard Design
+
+## Project Objectives
+- Monitor overall e-commerce sales and profitability.
+- Examine profit contributions across product sub-categories.
+- Explore sales performance over time.
+- Analyse customer distribution across regions and cities.
+- Present important business metrics in an interactive dashboard.
+
+## Skills Demonstrated
+- E-commerce data analysis
+- Sales and profitability analysis
+- KPI development
+- Data visualization
+- Geographical data analysis
+- Dashboard design
+
+## Project Type
+E-commerce Analytics | Looker Studio Dashboard
   
