@@ -1,3 +1,81 @@
+ 
+# Video Games Sales Analysis (EDA)
+
+## Project Overview
+This project explores video game sales data to identify patterns and trends across different platforms, genres, publishers, and regions. The analysis focuses on understanding how video game sales vary and which factors are associated with higher sales.
+
+The project uses Exploratory Data Analysis (EDA) to clean, examine, and visualize the dataset, then draw insights from the findings.
+
+## Objectives
+- Explore global video game sales trends.
+- Identify the platforms and genres with the highest sales.
+- Examine sales performance across different regions.
+- Identify publishers with strong sales performance.
+- Understand how video game releases and sales have changed over time.
+- Practice data cleaning, analysis, and visualization using Python.
+
+## Tools and Technologies
+- **Python** – data analysis
+- **Pandas** – data manipulation and cleaning
+- **NumPy** – numerical operations
+- **Matplotlib** – data visualization
+- **Seaborn** – statistical visualization
+- **Jupyter Notebook** – analysis environment
+
+## Project Workflow
+
+### 1. Data Loading and Inspection
+Loaded the dataset into a Pandas DataFrame and examined its structure, dimensions, column names, and data types.
+
+### 2. Data Cleaning
+Checked for missing values and duplicate records. Reviewed data quality issues and prepared the dataset for analysis.
+
+### 3. Exploratory Data Analysis
+Explored the dataset using summary statistics and visualizations to understand:
+- Sales distribution
+- Platform performance
+- Genre performance
+- Publisher performance
+- Regional sales patterns
+- Trends over time
+
+### 4. Data Visualization
+Used charts and plots to communicate patterns in the data and make comparisons across categories.
+
+### 5. Insights and Findings
+Summarized the major patterns observed during the analysis and considered what they reveal about video game sales.
+
+## Key Areas Explored
+- Global sales
+- North American sales
+- European sales
+- Japanese sales
+- Other regional sales
+- Platform and genre comparisons
+- Publisher performance
+- Release-year trends
+
+## Key Learnings
+Through this project, I practised:
+- Inspecting and understanding a real-world dataset.
+- Identifying and handling missing values.
+- Using Pandas for data manipulation.
+- Performing exploratory analysis.
+- Creating visualizations with Matplotlib and Seaborn.
+- Interpreting charts and communicating findings.
+
+## Conclusion
+This project strengthened my understanding of the EDA process and gave me practical experience working with Python libraries for data analysis. It also helped me improve my ability to identify patterns, interpret visualizations, and communicate findings from a dataset.
+
+## Repository Contents
+- `Video Games Sales EDA.ipynb` – Jupyter Notebook containing the analysis and visualizations.
+- `README.md` – Project documentation.
+- Dataset – The dataset used for the analysis, if included.
+
+
+
+
+
 # House Prices — Exploratory Data Analysis (EDA)
 
 ## Project Overview
