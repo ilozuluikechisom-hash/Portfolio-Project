@@ -180,3 +180,123 @@ The project also highlighted the importance of proper missing value treatment, o
 ---
 
 *This project was completed as part of my practical learning journey in Python and Data Analytics.*
+
+# Olist Brazilian E-Commerce: Exploratory Data Analysis
+
+## Project Overview
+
+This project explores the Olist Brazilian E-Commerce dataset to evaluate the performance of an online marketplace across sales, customer behaviour, payment preferences, delivery operations and customer satisfaction.
+
+The analysis uses Python to investigate business questions, assess data quality, identify patterns and translate findings into insights that can support business decision-making.
+
+## Business Objective
+
+To evaluate Olist's marketplace performance by analysing sales, customer purchasing behaviour, delivery efficiency and customer satisfaction, and identify data-supported opportunities for improvement.
+
+## Tools and Technologies
+
+- **Python** – Data analysis
+- **Pandas** – Data manipulation and analysis
+- **NumPy** – Numerical operations
+- **Matplotlib** – Data visualisation
+- **Seaborn** – Statistical data visualisation
+- **Jupyter Notebook** – Analysis environment
+
+## Dataset
+
+The project uses the Olist Brazilian E-Commerce dataset, which contains multiple interconnected datasets covering:
+
+- Customers
+- Orders
+- Order items
+- Payments
+- Reviews
+- Products
+- Sellers
+- Geolocation
+- Product category translations
+
+These datasets were examined and combined where necessary to answer the business questions.
+
+## Project Workflow
+
+The analysis followed these stages:
+
+1. **Business Understanding** – Defined the project objective and key business questions.
+2. **Data Inventory** – Examined the available datasets, columns, records and relationships.
+3. **Data Quality Assessment** – Investigated missing values, duplicates, inconsistent timestamps, unusual numerical values and referential integrity.
+4. **Data Cleaning and Preparation** – Prepared analysis-ready datasets while preserving original records and applying question-specific treatments.
+5. **Exploratory Data Analysis** – Analysed sales, customers, payment methods, delivery performance and reviews.
+6. **Statistical Analysis** – Examined numerical patterns and relationships between selected business variables.
+7. **Business Insights** – Interpreted the findings in a business context.
+8. **Recommendations and Conclusion** – Identified areas for further investigation and potential operational improvement.
+
+## Business Questions
+
+The project addressed the following questions:
+
+1. How has Olist's monthly product sales value changed over time?
+2. Which product categories generate the highest sales value?
+3. Which payment methods do customers use most frequently?
+4. How many unique customers have purchased through Olist?
+5. What proportion of customers make repeat purchases?
+6. Which customer states contribute the highest number of customers?
+7. What is the average time between purchase and customer delivery?
+8. What proportion of delivered orders arrive later than estimated?
+9. Which customer states experience the longest delivery times?
+10. How are customer review scores distributed?
+11. Are late deliveries associated with lower review scores?
+12. Which product categories receive the lowest average review scores?
+
+## Key Findings
+
+Some of the major findings from the analysis include:
+
+- **Sales performance:** Product sales value increased substantially over the observed period, although monthly fluctuations were present.
+- **Product categories:** Health & Beauty recorded the highest product sales value among the categories examined.
+- **Payment preferences:** Credit cards were the most frequently used payment method.
+- **Customer retention:** Approximately 3% of unique customers made repeat purchases within the observed period.
+- **Customer distribution:** São Paulo accounted for approximately 41.92% of unique customers with delivered orders.
+- **Delivery performance:** The average delivery time was approximately 12.62 days.
+- **Late deliveries:** Approximately 8.19% of eligible delivered orders arrived later than estimated.
+- **Customer satisfaction:** Five-star reviews were the most common, accounting for approximately 57.78% of review records.
+- **Delivery and reviews:** Late deliveries were associated with substantially lower average review scores (2.56 compared with 4.29 for orders delivered on time or early).
+
+## Data Quality Considerations
+
+The data quality assessment identified several issues that required careful treatment:
+
+- Missing values across selected datasets.
+- Eight delivered orders without customer delivery dates.
+- Six cancelled orders with delivery timestamps.
+- 1,382 orders with timestamp-sequence inconsistencies.
+- Zero-value payment and freight records.
+- Products with missing category and other metadata fields.
+- Multiple review records associated with some orders.
+- One-to-many relationships across payment and order-item records.
+
+Rather than automatically deleting unusual or incomplete records, treatment decisions were based on their relevance to each business question. Records with unreliable delivery sequences were excluded from calculations requiring verified delivery chronology.
+
+## Important Limitations
+
+- Product sales value represents the sum of product item prices and should not be interpreted as Olist's actual revenue or profit.
+- The repeat-purchase rate reflects the observed dataset period and may not represent customers' long-term purchasing behaviour.
+- The relationship between late deliveries and lower review scores indicates association, not causation.
+- Some product categories have very small review samples, making their average scores less reliable.
+- Delivery-time analysis is limited to eligible delivered orders with valid timestamps.
+
+## Conclusion
+
+This project provided an opportunity to examine how sales performance, customer purchasing behaviour, payment preferences, delivery operations and customer satisfaction relate to the overall performance of an e-commerce marketplace.
+
+Beyond identifying numerical patterns, the analysis emphasised the importance of data quality, appropriate aggregation, careful interpretation and recognising the limitations of business conclusions.
+
+The project strengthened my ability to approach datasets with business questions, conduct structured exploratory analysis and communicate findings in a meaningful way.
+
+---
+
+**Project Type:** Exploratory Data Analysis (EDA)  
+**Domain:** E-Commerce / Business Analytics  
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
+
+*This project was completed as part of my ongoing development in data analytics.*
