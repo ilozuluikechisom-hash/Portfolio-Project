@@ -300,3 +300,143 @@ The project strengthened my ability to approach datasets with business questions
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
 *This project was completed as part of my ongoing development in data analytics.*
+
+# Superstore Business Performance Dashboard
+
+## Project Overview
+
+This project involves developing an interactive business dashboard using Python and Streamlit to analyze and visualize sales performance using the Sample Superstore dataset.
+
+The dashboard provides an overview of key business performance indicators and allows users to explore sales and profit trends across different categories, regions, and customer segments.
+
+## Project Objectives
+
+- Analyze business sales and profit performance.
+- Track important business KPIs.
+- Explore sales trends over time.
+- Compare performance across product categories and regions.
+- Build an interactive dashboard for business reporting.
+- Generate an Excel report from the analyzed data.
+
+## Tools and Technologies
+
+- **Python:** Main programming language.
+- **Pandas:** Data cleaning, manipulation, and analysis.
+- **Plotly:** Interactive data visualizations.
+- **Streamlit:** Interactive dashboard development.
+- **Excel:** Dataset storage and automated report output.
+
+## Dataset
+
+The project uses the Sample Superstore Excel dataset.
+
+The dataset contains information relating to:
+- Orders and shipping details.
+- Customers and customer segments.
+- Product categories and sub-categories.
+- Sales, quantity, discounts, and profit.
+- Geographic information, including regions, states, and cities.
+
+The dashboard uses the Orders worksheet.
+
+## Dashboard Features
+
+### Key Performance Indicators (KPIs)
+
+The dashboard displays four major business metrics:
+
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Customers
+
+### Interactive Filters
+
+Users can explore the dataset using filters for:
+- Region
+- Product Category
+- Order Date Range
+
+### Data Visualizations
+
+The dashboard includes visual analysis of:
+
+- Sales by Category
+- Profit by Region
+- Sales by Segment
+- Monthly Sales Trend
+- Profit by Category
+
+### Product Performance
+
+A Top 10 Products by Sales summary provides an overview of the products generating the highest sales.
+
+### Automated Reporting
+
+The project includes an Excel reporting component designed to generate a business performance summary from the filtered dataset.
+
+## Project Structure
+
+```text
+Superstore_Dashboard/
+│
+├── app.py
+├── Sample - Superstore.xls
+├── requirements.txt
+├── Superstore_Automated_Report.xlsx
+└── README.md
+```
+
+*Note: The automated report file is generated when the reporting component runs successfully.*
+
+## Installation and Setup
+
+### 1. Install Python
+
+Ensure Python is installed on your computer.
+
+### 2. Install the required libraries
+
+Open Command Prompt in the project folder and run:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the dashboard
+
+Run the following command:
+
+```bash
+streamlit run app.py
+```
+
+### 4. Open the dashboard
+
+Streamlit will provide a local URL, usually:
+
+```text
+http://localhost:8501
+```
+
+Open the URL in your web browser to interact with the dashboard.
+
+## Skills Demonstrated
+
+This project demonstrates practical application of:
+
+- Python programming
+- Data manipulation with Pandas
+- Exploratory data analysis
+- Data visualization
+- KPI development
+- Interactive dashboard development
+- Excel reporting and automation
+
+## Conclusion
+
+The Superstore Business Performance Dashboard demonstrates how Python and business intelligence tools can be used to transform raw business data into meaningful visual insights.
+
+The project forms part of my continued development in data analytics, with a focus on practical problem-solving, data storytelling, and business reporting.
+
+**Developed as part of my Data Analytics learning journey.**
