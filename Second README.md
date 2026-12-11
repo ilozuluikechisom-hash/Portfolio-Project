@@ -434,9 +434,172 @@ This project demonstrates practical application of:
 - Excel reporting and automation
 
 ## Conclusion
-
 The Superstore Business Performance Dashboard demonstrates how Python and business intelligence tools can be used to transform raw business data into meaningful visual insights.
 
-The project forms part of my continued development in data analytics, with a focus on practical problem-solving, data storytelling, and business reporting.
+
+
+# Healthcare Analytics Dashboard
+
+An interactive healthcare analytics dashboard developed using **Python, Pandas, Plotly and Dash** to explore hospital admissions, patient demographics, medical conditions, billing patterns and healthcare-related metrics.
+
+## Project Overview
+
+This project focuses on analysing healthcare data through an interactive dashboard. It allows users to explore admission trends, patient demographics, medical conditions, billing information, insurance providers and test results using interactive visualisations and filters.
+
+The project uses the Healthcare Dataset by Prasad Patil, sourced from Kaggle.
+
+The original dataset contains 55,500 records and 15 columns.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Plotly
+- Dash
+- Dash Bootstrap Components
+- OpenPyXL
+
+## Dashboard Features
+
+The dashboard includes:
+
+- **KPI Cards:** Total admissions, unique patients, average billing amount and average length of stay.
+- **Interactive Filters:** Admission date, gender, medical condition and admission type.
+- **Monthly Admission Trends:** Visualisation of admission patterns over time.
+- **Admission Type Analysis:** Comparison of elective, emergency and urgent admissions.
+- **Medical Condition Analysis:** Distribution of admissions across medical conditions.
+- **Age Group Analysis:** Exploration of patient age categories.
+- **Insurance Billing Analysis:** Comparison of billing amounts across insurance providers.
+- **Test Results Analysis:** Distribution of normal, abnormal and inconclusive test results.
+- **Hospital Analysis:** Comparison of admissions across hospitals.
+- **Patient Records Table:** Interactive display of admission records.
+- **Excel Report Download:** Export of dashboard data for further analysis.
+
+## Data Cleaning and Quality Checks
+
+Data quality checks were performed before updating the dashboard to use the cleaned dataset.
+
+The following checks and actions were completed:
+
+| Data Quality Check | Result |
+|---|---|
+| Original records | 55,500 |
+| Original columns | 15 |
+| Missing values | None detected |
+| Exact duplicate rows | 534 |
+| Duplicate rows removed | 534 |
+| Cleaned records | 54,966 |
+| Remaining exact duplicates | 0 |
+| Negative billing records | 108 |
+| Billing outliers using IQR | 0 |
+| Invalid admission/discharge date order | 0 |
+
+### Data Cleaning Decisions
+
+- Exact duplicate records were removed using Pandas `drop_duplicates()`.
+- The original dataset was preserved.
+- A separate cleaned dataset, `healthcare_cleaned.csv`, was created.
+- Negative billing values were retained because their meaning could not be established from the available dataset fields.
+- Billing outliers were investigated using the Interquartile Range (IQR) method. No values were identified outside the calculated bounds.
+
+## Dashboard Validation
+
+The dashboard's main KPI calculations were independently checked against the cleaned dataset.
+
+| KPI | Validated Result |
+|---|---:|
+| Total Admissions | 54,966 |
+| Average Billing Amount | 25,544.31 |
+| Average Length of Stay | 15.5 days |
+
+The dashboard was also tested to confirm that:
+
+- Filters update the dashboard.
+- Charts respond to filter selections.
+- The patient records table updates.
+- Excel report downloads work.
+
+## Project Structure
+
+```text
+Healthcare_Dash_Project/
+│
+├── app.py
+├── assets/
+│   └── style.css
+│
+├── billing_analysis.py
+├── billing_investigation.py
+├── billing_outliers.py
+├── clean_data.py
+├── data_quality.py
+├── duplicate_analysis.py
+├── validate_kpis.py
+│
+├── healthcare_dataset.csv
+├── healthcare_cleaned.csv
+├── requirements.txt
+└── README.md
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Healthcare_Dash_Project
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the dashboard
+
+```bash
+python app.py
+```
+
+### 5. Open the dashboard
+
+Visit the following address in your browser:
+
+```text
+http://127.0.0.1:8050/
+```
+
+## Dataset Source
+
+**Healthcare Dataset – Prasad Patil**
+
+[Kaggle Dataset](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)
+
+## Limitations
+
+- The dataset is synthetic and does not represent actual patient records.
+- Negative billing records remain in the cleaned dataset because their meaning could not be confirmed.
+- The dashboard is intended for exploratory data analysis and portfolio demonstration, not clinical decision-making.
+
+## Key Learning Outcomes
+
+Through this project, I worked on:
+
+- Data cleaning and preprocessing with Pandas.
+- Data quality assessment and validation.
+- Exploratory data analysis.
+- KPI development and validation.
+- Interactive dashboard development with Plotly Dash.
+- Data visualisation and reporting.
+- Exporting analytical data to Excel.
+
 
 **Developed as part of my Data Analytics learning journey.**
