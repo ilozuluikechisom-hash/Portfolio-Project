@@ -1,60 +1,132 @@
-# Data Analytics Portfolio
+# Chisom Ilozuluike | Data Analytics Portfolio
 
-**Chisom Ilozuluike**  
-Data Analytics | Business Intelligence | Data Visualization
+**Data Analyst | Business Intelligence | Data Visualization**
 
-Welcome to my data analytics portfolio. This repository brings together practical projects where I explore datasets, clean and analyse information, develop dashboards, and communicate findings.
+I build practical analytics projects that turn raw data into structured analysis, clear dashboards and useful business insights. My portfolio covers operational performance, healthcare, sales, human resources, customer behaviour and exploratory data analysis.
 
-My academic background in Clinical Physiology has shaped my interest in using data to understand patterns and support informed decisions, particularly across business, healthcare and operational settings.
+With an academic background in Clinical Physiology, I bring a structured, evidence-focused approach to problem-solving and an interest in applying data to real-world decisions.
 
-## Skills & Tools
+[Explore the projects](#featured-projects) · [Browse all project documentation](docs/PROJECT-CATALOG.md)
 
-| Area | Tools and techniques |
+---
+
+## Technical Skills
+
+| Category | Tools |
 |---|---|
-| Data analysis | Exploratory data analysis, data cleaning, KPI development |
-| Querying | SQL, joins, CTEs, window functions |
-| Spreadsheets | Microsoft Excel, Google Sheets, pivot tables |
+| Data querying | SQL |
+| Data analysis | Excel, Google Sheets, Python (Jupyter Notebook) |
 | Business intelligence | Power BI, Tableau, Looker Studio |
-| Reporting | Dashboard design, data visualization, insight communication |
+| Analytical methods | Data cleaning, exploratory data analysis, KPI tracking, trend analysis |
+| Communication | Dashboard design, data visualization, insight reporting |
 
 ## Featured Projects
 
-| Project | Focus | Tools |
-|---|---|---|
-| **Swift Route – Delivery Performance** | Delivery operations, order status, on-time performance and customer satisfaction | Power BI |
-| **Hospital Operations & Patient Appointments** | Patient demographics, appointment outcomes and service activity | Excel |
-| **COVID-19 Data Exploration** | Cases, deaths, vaccinations and population-level comparisons | SQL Server |
-| **Nashville Housing Data Cleaning** | Standardising fields, handling missing values and removing duplicates | SQL Server |
-| **Airbnb Market Analysis – Rio de Janeiro** | Listing prices, room types, neighbourhoods and availability | Google Sheets |
-| **HR Analytics – Employee Attrition** | Workforce composition and employee attrition patterns | Tableau, Looker Studio |
-| **Electric Vehicle Analysis** | EV adoption and market patterns | Tableau |
-| **Environmental Impact Analysis** | Emissions, energy, water use and recycling indicators | Tableau |
-| **Virat Kohli Career Performance** | Cricket performance across formats | Power BI |
-| **Uber Booking Analysis** | Booking patterns, completion and cancellations | Power BI |
-| **Zomato Restaurant Performance** | Restaurant sales, customer and category analysis | Power BI |
+### 1. Swift Route — Delivery Performance Dashboard
+**Power BI · Operations Analytics**
 
-## Browse the Portfolio
+Analysed logistics performance across order volume, delivery status, on-time delivery, customer satisfaction and average delivery time.
 
-- [Detailed project catalogue](docs/PROJECT-CATALOG.md) – project context, objectives, methods, findings and learning notes.
-- [SQL files and datasets](.) – SQL scripts and supporting data files.
-- [Dashboard files and exports](.) – dashboard workbooks, Power BI files, screenshots and PDF exports.
+- Evaluated operational KPIs and delivery outcomes.
+- Presented performance indicators in an interactive dashboard.
+- Focused on identifying service-performance patterns.
 
-## Repository Structure
+[View dashboard image](Swift%20Route%20Logistics%20Dashboard%20.png) · [Download Power BI file](Swift%20Route%20Logistics%20Dashboard.pbix)
 
-```text
-Portfolio-Project/
-├── docs/
-│   └── PROJECT-CATALOG.md
-├── SQL scripts and datasets
-├── Excel workbooks
-├── Power BI dashboards and exports
-├── Tableau dashboard exports
-├── Google Sheets and Looker Studio materials
-└── README.md
-```
+![Swift Route dashboard](Swift%20Route%20Logistics%20Dashboard%20.png)
 
-## About
+### 2. Hospital Operations & Patient Appointments
+**Microsoft Excel · Healthcare Operations**
 
-I am continuously developing my analytical skills through hands-on projects and practical problem-solving. I aim to make each project clear, reproducible where possible, and focused on communicating useful insights.
+Explored appointment activity, patient characteristics, appointment outcomes and operational patterns in a healthcare setting.
 
-Thank you for visiting my portfolio.
+[View dashboard](Hospital%20Operations%20%26%20Patient%20Appointments%20dashboard.png) · [Download workbook](Hospital%20Operations%20%26%20Patient%20Appointments%20Analysis..xlsx)
+
+### 3. COVID-19 Data Exploration
+**SQL · Data Exploration**
+
+Explored COVID-19 data through structured queries and comparisons across reported cases, deaths and related measures.
+
+[View SQL project file](Covid%20Dashboard)
+
+### 4. Nashville Housing — Data Cleaning
+**SQL · Data Preparation**
+
+Practised data-cleaning workflows on housing records, including standardisation and preparation for analysis.
+
+[View dataset](Nashville%20Housing%20Data%20for%20Data%20Cleaning.csv) · [View SQL project](alex%20first%20portfolio%20project.sql)
+
+### 5. Airbnb Market Analysis — Rio de Janeiro
+**Google Sheets · Market Analysis**
+
+Examined listing characteristics, room types, neighbourhood distribution, pricing and availability.
+
+[View project dashboard](Air%20Bnb%20Listing%20dashboard.png) · [View analysis](Google%20sheet%20Dashboard)
+
+### 6. HR Analytics — Employee Attrition
+**Tableau / Excel · People Analytics**
+
+Explored workforce composition and employee attrition patterns through dashboard-based reporting.
+
+[View Tableau dashboard](HR%20Analytics%20dashboard%20.png) · [View Excel workbook](Employee%20Attrition%20Dashboard.xlsx) · [View dashboard report](HR_ANALYTICS_DASHBOARD%20(1).pdf)
+
+### 7. Electric Vehicle Analysis
+**Tableau · Market Trends**
+
+Visualised electric vehicle data to explore adoption and market patterns.
+
+[View dashboard](Electric%20Vehicle%20Analysis%20Dashboard.png)
+
+### 8. Environmental Impact Analysis
+**Tableau · Sustainability Analytics**
+
+Explored environmental indicators, including emissions, energy usage, water consumption, recycling and compliance.
+
+[View dashboard](Environmental%20Impact%20dashboard.png) · [View dashboard export](Environmental%20Impact%20Dashboard)
+
+### 9. Virat Kohli — Career Performance
+**Power BI · Sports Analytics**
+
+Built a performance dashboard to explore batting output and performance patterns across cricket formats.
+
+[View dashboard](Virat%20Kohli%20Dashboard.png) · [Download Power BI file](Virat%20Kohli%20Dashboard.pbix)
+
+### 10. Uber Booking Analysis
+**Power BI · Mobility Analytics**
+
+Explored booking activity, completion and cancellation patterns, vehicle categories and customer and driver ratings.
+
+[View dashboard](Uber%20Dashboard.png) · [Download Power BI file](Uber%20dashboard.pbix)
+
+### 11. Zomato Restaurant Performance
+**Power BI · Sales & Customer Analytics**
+
+Analysed restaurant performance, sales patterns, customer metrics, ratings and cuisine categories.
+
+[View dashboard](Zomato%20Restaurant%20Dashboard)
+
+---
+
+## Additional Projects
+
+- **Excel:** [Vrinda Store Sales](Vrinda%20dashboard.png) · [Coffee Shop Sales](Coffee%20Shop%20Sales%20Dashboard%20Screenshot) · [IPL Dashboard](IPL%20Dashboard%20Screenshot) · [Employee Attrition](Employee%20Attrition%20Excel%20Dashboard%20Screenshot)
+- **Exploratory Data Analysis:** [Movie Correlation](Movie%20Correlation.ipynb) · [House Price EDA](House%20Price%20EDA.html) · [Olist Advanced EDA](Olist_Advanced_EDA.html) · [Video Games YouTube Project](Video%20Games%20Youtube%20Project.html)
+- **Looker Studio:** [Sales Dashboard](Sales_Dasboard%20(1).pdf) · [E-commerce Sales & Profitability](E-commerce_Sales_%26_Profitability_Analysis_Dashboard.pdf)
+
+## Project Documentation
+
+For extended project descriptions, objectives, analytical approach, dashboard features, findings and learning notes, see the **[Detailed Project Catalogue](docs/PROJECT-CATALOG.md)**.
+
+## Repository Guide
+
+This repository contains project documentation, SQL scripts, datasets, Excel workbooks, Power BI files, dashboard screenshots, PDF exports and Jupyter/HTML analysis outputs. Individual project links above take you directly to available files.
+
+## About Me
+
+I am developing my career in data analytics and business intelligence through hands-on projects and continuous learning. I am particularly interested in using data to understand operational challenges, identify patterns and communicate findings that support better decisions.
+
+**Open to:** Data Analyst · Business Analyst · BI Analyst · Reporting Analyst opportunities
+
+---
+
+*Thank you for taking the time to review my work.*
