@@ -42,19 +42,19 @@ Explored appointment activity, patient characteristics, appointment outcomes and
 
 [View dashboard](Hospital%20Operations%20%26%20Patient%20Appointments%20dashboard.png) · [Download workbook](Hospital%20Operations%20%26%20Patient%20Appointments%20Analysis..xlsx)
 
-### 3. COVID-19 Data Exploration
-**SQL · Data Exploration**
+### 3. COVID-19 Dashboard
+**Tableau · Public Health Data Visualization**
 
-Explored COVID-19 data through structured queries and comparisons across reported cases, deaths and related measures.
+Presented COVID-19 trends in an interactive dashboard, exploring reported cases and related public-health measures.
 
-[View SQL project file](Covid%20Dashboard)
+[View interactive Tableau dashboard](https://public.tableau.com/app/profile/stephanie.ilozuluile/viz/CovidDashboard_17863582388810/Dashboard1?publish=yes)
 
 ### 4. Nashville Housing — Data Cleaning
 **SQL · Data Preparation**
 
 Practised data-cleaning workflows on housing records, including standardisation and preparation for analysis.
 
-[View dataset](Nashville%20Housing%20Data%20for%20Data%20Cleaning.csv) · [View SQL project](alex%20first%20portfolio%20project.sql)
+[View dataset](Nashville%20Housing%20Data%20for%20Data%20Cleaning.csv) · [View SQL script](alex%20first%20portfolio%20project.sql)
 
 ### 5. Airbnb Market Analysis — Rio de Janeiro
 **Google Sheets · Market Analysis**
@@ -63,42 +63,49 @@ Examined listing characteristics, room types, neighbourhood distribution, pricin
 
 [View project dashboard](Air%20Bnb%20Listing%20dashboard.png) · [View analysis](Google%20sheet%20Dashboard)
 
-### 6. HR Analytics — Employee Attrition
+### 6. Diabetes Patient Analytics
+**SQL · Healthcare Data Analysis**
+
+Explored a diabetes patient dataset, including data quality checks, null-value handling and categorical data review.
+
+[View SQL analysis](Diabetic%20Dataset.sql)
+
+### 7. HR Analytics — Employee Attrition
 **Tableau / Excel · People Analytics**
 
 Explored workforce composition and employee attrition patterns through dashboard-based reporting.
 
 [View Tableau dashboard](HR%20Analytics%20dashboard%20.png) · [View Excel workbook](Employee%20Attrition%20Dashboard.xlsx) · [View dashboard report](HR_ANALYTICS_DASHBOARD%20(1).pdf)
 
-### 7. Electric Vehicle Analysis
+### 8. Electric Vehicle Analysis
 **Tableau · Market Trends**
 
 Visualised electric vehicle data to explore adoption and market patterns.
 
 [View dashboard](Electric%20Vehicle%20Analysis%20Dashboard.png)
 
-### 8. Environmental Impact Analysis
+### 9. Environmental Impact Analysis
 **Tableau · Sustainability Analytics**
 
 Explored environmental indicators, including emissions, energy usage, water consumption, recycling and compliance.
 
 [View dashboard](Environmental%20Impact%20dashboard.png) · [View dashboard export](Environmental%20Impact%20Dashboard)
 
-### 9. Virat Kohli — Career Performance
+### 10. Virat Kohli — Career Performance
 **Power BI · Sports Analytics**
 
 Built a performance dashboard to explore batting output and performance patterns across cricket formats.
 
 [View dashboard](Virat%20Kohli%20Dashboard.png) · [Download Power BI file](Virat%20Kohli%20Dashboard.pbix)
 
-### 10. Uber Booking Analysis
+### 11. Uber Booking Analysis
 **Power BI · Mobility Analytics**
 
 Explored booking activity, completion and cancellation patterns, vehicle categories and customer and driver ratings.
 
-[View dashboard](Uber%20Dashboard.png) · [Download Power BI file](Uber%20dashboard.pbix)
+[View dashboard](Uber%20Dashboard.png) *(Power BI source file is not currently available in this repository.)*
 
-### 11. Zomato Restaurant Performance
+### 12. Zomato Restaurant Performance
 **Power BI · Sales & Customer Analytics**
 
 Analysed restaurant performance, sales patterns, customer metrics, ratings and cuisine categories.
