@@ -603,3 +603,103 @@ Through this project, I worked on:
 
 
 **Developed as part of my Data Analytics learning journey.**
+
+
+# Global Development Insights Dashboard
+
+## Project Overview
+
+The **Global Development Insights Dashboard** is an interactive data analytics project built with Python, Streamlit, Pandas and Plotly.
+
+The dashboard explores global development indicators across different continents and countries, focusing on population, economic growth (GDP per capita), and life expectancy.
+
+It provides an interactive way to examine differences between continents, identify patterns and understand the relationship between economic performance and quality of life.
+
+## Project Objectives
+
+- Explore population distribution across continents.
+- Compare average GDP per capita between continents.
+- Examine life expectancy patterns across different regions.
+- Investigate the relationship between GDP per capita and life expectancy.
+- Track changes in life expectancy over time.
+- Provide interactive filters for exploring specific continents and years.
+
+## Key Dashboard Features
+
+### 1. Global Overview (KPIs)
+- Total number of countries.
+- Total population.
+- Average life expectancy.
+- Average GDP per capita.
+
+### 2. GDP per Capita by Continent
+A bar chart comparing average GDP per capita across continents.
+
+### 3. Life Expectancy Distribution
+A box plot showing the distribution of life expectancy across continents.
+
+### 4. GDP vs Life Expectancy
+An interactive scatter plot exploring the relationship between economic wealth and life expectancy, with bubble sizes representing population.
+
+### 5. Population Distribution
+A pie chart illustrating each continent's share of the total population.
+
+### 6. Life Expectancy Trends
+A line chart showing how average life expectancy has changed across continents over time.
+
+### 7. Country-Level Data
+An interactive table displaying country-level indicators, with an option to download filtered results as a CSV file.
+
+## Tools and Technologies
+
+- **Python:** Data analysis and dashboard development.
+- **Pandas:** Data manipulation and aggregation.
+- **Streamlit:** Interactive dashboard development.
+- **Plotly Express:** Data visualization.
+- **Gapminder Dataset:** Source of the global development data.
+
+## Dataset
+
+The project uses the Gapminder dataset available through Plotly Express.
+
+It contains information on:
+- Country
+- Continent
+- Year
+- Population
+- Life expectancy
+- GDP per capita
+
+## Installation and Setup
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Navigate into the project directory:
+
+   ```bash
+   cd global-development-insights
+   ```
+
+3. Install the required libraries:
+
+   ```bash
+   pip install streamlit pandas plotly
+   ```
+
+4. Run the dashboard:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+## Key Takeaway
+
+This project demonstrates how Python can be used to transform raw datasets into interactive visualizations that make global development indicators easier to explore and understand.
+
+---
+
+**Developed as part of my continuous learning journey in Data Analytics.**
