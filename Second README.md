@@ -703,3 +703,119 @@ This project demonstrates how Python can be used to transform raw datasets into 
 ---
 
 **Developed as part of my continuous learning journey in Data Analytics.**
+
+# Quotes and Authors Web Scraper
+
+## Project Overview
+
+This project is a beginner-friendly web scraping project built with Python, Requests, Beautiful Soup, and Pandas.
+
+The project extracts quotes, authors, and associated tags from [Quotes to Scrape](https://quotes.toscrape.com/), a website designed for practising web scraping.
+
+The extracted information is collected across multiple pages, cleaned, organised into a structured dataset, and exported into different file formats.
+
+## Project Objectives
+
+- Understand how to retrieve webpage content using Python.
+- Practise parsing HTML with Beautiful Soup.
+- Extract quotes, authors, and tags from a website.
+- Implement pagination to collect information across multiple pages.
+- Clean and organise extracted data using Pandas.
+- Export datasets into CSV, Excel, and JSON formats.
+
+## Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Python | Programming language |
+| Requests | Retrieving webpage content |
+| Beautiful Soup | Parsing HTML and extracting data |
+| Pandas | Data cleaning and organisation |
+| Jupyter Notebook | Development environment |
+| OpenPyXL | Writing Excel files |
+
+## Website Analysed
+
+**Website:** [Quotes to Scrape](https://quotes.toscrape.com/)
+
+The website contains quotes from different authors, alongside tags describing each quote.
+
+The following information was extracted:
+
+- Quote: The actual quote text.
+- Author: The name of the person attributed to the quote.
+- Tags: Categories associated with each quote.
+
+## Data Extraction Process
+
+The scraping process involved the following steps:
+
+1. Sending HTTP requests to retrieve webpage content using Requests.
+2. Parsing the returned HTML using Beautiful Soup.
+3. Identifying relevant HTML elements and attributes.
+4. Extracting quote text, author names, and tags.
+5. Implementing pagination to navigate through multiple pages.
+6. Storing the extracted records in a Python list of dictionaries.
+
+## Data Cleaning and Preparation
+
+Pandas was used to transform the extracted records into a DataFrame.
+
+The cleaning process included:
+
+- Checking the dataset structure.
+- Identifying missing values.
+- Removing duplicate records.
+- Removing records with missing quote text or author names.
+- Resetting the DataFrame index.
+
+## Data Analysis
+
+Basic exploratory analysis was performed to understand the extracted dataset.
+
+This included:
+
+- Counting the total number of quotes.
+- Identifying the number of unique authors.
+- Finding authors with the highest number of quotes.
+
+## Data Storage
+
+The cleaned dataset was exported into three formats:
+
+- `quotes.csv`
+- `quotes.xlsx`
+- `quotes.json`
+
+These formats allow the extracted information to be used in different data analysis and reporting workflows.
+
+## Project Files
+
+```text
+beautifulsoup-quotes-web-scraper/
+│
+├── Project_1_Quotes_Web_Scraper.ipynb
+├── quotes.csv
+├── quotes.xlsx
+├── quotes.json
+└── README.md
+```
+
+## Key Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Retrieving data from websites using Python.
+- Understanding and parsing HTML structures.
+- Extracting structured information with Beautiful Soup.
+- Handling pagination during web scraping.
+- Cleaning and organising extracted data with Pandas.
+- Exporting datasets into multiple file formats.
+
+## Conclusion
+
+This project provided an introduction to the practical application of web scraping in data analytics.
+
+It demonstrated how information can be collected from publicly accessible websites, transformed into structured datasets, and prepared for further analysis.
+
+This is my first project in my Beautiful Soup learning journey, and I look forward to applying these skills to more complex web scraping projects.
