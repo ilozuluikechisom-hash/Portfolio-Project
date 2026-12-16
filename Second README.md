@@ -819,3 +819,115 @@ This project provided an introduction to the practical application of web scrapi
 It demonstrated how information can be collected from publicly accessible websites, transformed into structured datasets, and prepared for further analysis.
 
 This is my first project in my Beautiful Soup learning journey, and I look forward to applying these skills to more complex web scraping projects.
+
+
+
+
+# Books to Scrape – Book Catalogue Web Scraper
+
+## Project Overview
+
+The **Books to Scrape – Book Catalogue Web Scraper** is a Python web scraping project that extracts book information from [Books to Scrape](https://books.toscrape.com/), a website designed for practising web scraping.
+
+The project uses Python, Requests and BeautifulSoup to collect book information across multiple catalogue pages. Pandas is then used to organise and clean the extracted data before exporting it into different file formats.
+
+A total of **1,000 books** were scraped from the website.
+
+## Project Objectives
+
+- Extract book information from a website using Python.
+- Navigate through multiple catalogue pages using pagination.
+- Collect structured data from HTML elements.
+- Clean and transform extracted data.
+- Store the collected information in a Pandas DataFrame.
+- Export the final dataset into CSV, Excel and JSON formats.
+
+## Tools and Technologies
+
+- **Python:** Main programming language.
+- **Requests:** Sends HTTP requests to retrieve webpage content.
+- **BeautifulSoup:** Parses HTML and extracts book information.
+- **Pandas:** Organises, cleans and transforms the scraped data.
+- **Jupyter Notebook:** Development environment.
+
+## Data Collected
+
+The scraper extracts four main attributes for each book:
+
+| Column | Description |
+|---|---|
+| Title | Full title of the book |
+| Price | Listed book price |
+| Availability | Stock availability displayed on the catalogue |
+| Rating | Book rating converted into a numerical value |
+
+## Project Workflow
+
+1. **Website inspection:** Examined the website's HTML structure to identify the elements containing book information.
+2. **Data extraction:** Used BeautifulSoup to extract book titles, prices, availability and ratings.
+3. **Pagination:** Implemented navigation through the catalogue pages to collect records from the entire website.
+4. **Data organisation:** Stored the extracted records in a Pandas DataFrame.
+5. **Data cleaning:** Converted prices into numerical values and mapped rating descriptions to numerical scores.
+6. **Data validation:** Checked the dataset for missing values and duplicate records.
+7. **Data export:** Saved the dataset in CSV, Excel and JSON formats.
+
+## Data Cleaning and Transformation
+
+The following transformations were performed:
+
+- Removed currency symbols from the price values and converted prices to numeric data types.
+- Converted rating categories (One, Two, Three, Four and Five) into numerical values (1–5).
+- Checked for missing values and duplicate records.
+
+## Dataset Summary
+
+| Metric | Result |
+|---|---:|
+| Total books scraped | 1,000 |
+| Total columns | 4 |
+| Missing values | 0 |
+| Duplicate records | 0 |
+
+## Exported Files
+
+The dataset was exported into three formats:
+
+- `books_catalogue.csv`
+- `books_catalogue.xlsx`
+- `books_catalogue.json`
+
+## How to Run the Project
+
+1. Clone or download this repository.
+2. Install the required libraries:
+
+```bash
+pip install requests beautifulsoup4 pandas openpyxl
+```
+
+3. Open `Project_2_Book_Catalogue_Web_Scraper.ipynb` in Jupyter Notebook.
+4. Run the notebook cells sequentially.
+5. The extracted dataset can then be exported into the required formats.
+
+## Key Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Sending HTTP requests and retrieving webpage content.
+- Inspecting and navigating HTML structures.
+- Extracting information using BeautifulSoup.
+- Implementing pagination in a web scraper.
+- Working with dictionaries and lists to structure extracted data.
+- Cleaning and transforming data with Pandas.
+- Exporting structured datasets into multiple formats.
+
+## Project Status
+
+**Completed:** Multi-page catalogue scraping, extraction of 1,000 book records, data cleaning, validation and data export.
+
+**Future Improvement:** Extend the scraper to visit individual product pages and extract additional book attributes.
+
+---
+
+**Author:** Chisom Ilozuluike  
+**Project:** Python Web Scraping – Project 2
