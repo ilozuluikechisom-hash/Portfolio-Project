@@ -1057,3 +1057,276 @@ This website is designed for practising web scraping techniques.
 **Project Category:** Web Scraping | Python | Data Extraction | Data Cleaning
 
 **Author:** Chisom Ilozuluike
+
+# Books to Scrape – Web Scraper Using Scrapy
+
+## Project Overview
+
+The Books to Scrape Web Scraper is a Python-based web scraping project developed using the Scrapy framework.
+
+The project extracts book information from the [Books to Scrape](https://books.toscrape.com/) website, a practice website designed for learning web scraping techniques.
+
+The scraper navigates through the website's catalogue pages, visits individual book pages and collects structured information about each book.
+
+A total of 1,000 book records were extracted and exported into JSON, CSV and Excel formats.
+
+## Project Objectives
+
+- Build a web scraper using the Scrapy framework.
+- Extract information from multiple catalogue pages.
+- Implement pagination to navigate through the website.
+- Follow individual book links to retrieve detailed information.
+- Organise scraped information into a structured dataset.
+- Export the extracted data into multiple file formats.
+
+## Tools and Technologies
+
+- **Python:** Main programming language.
+- **Scrapy:** Web scraping and crawling framework.
+- **Pandas:** Data organisation and export.
+- **OpenPyXL:** Excel file generation.
+- **Anaconda Prompt:** Python environment and project execution.
+
+## Dataset Description
+
+The scraper extracted 1,000 books containing six fields:
+
+| Column | Description |
+|---|---|
+| Title | Name of the book. |
+| Price | Listed price of the book. |
+| Availability | Stock availability information. |
+| Rating | Star rating assigned to the book. |
+| Product URL | Link to the individual book page. |
+| Description | Description of the book. |
+
+## Web Scraping Process
+
+1. Created a Scrapy project and generated a spider.
+2. Configured the target website and starting URL.
+3. Used CSS selectors to identify book listings on catalogue pages.
+4. Extracted individual book URLs.
+5. Followed individual book links to retrieve detailed information.
+6. Implemented pagination to crawl additional catalogue pages.
+7. Used Scrapy's item extraction workflow to collect the records.
+8. Exported the scraped results into JSON, CSV and Excel formats.
+9. Performed data quality checks on the resulting dataset.
+
+## Project Results
+
+The scraper successfully collected:
+
+- **1,000** book records.
+- **6** structured data fields.
+- **50** catalogue pages crawled.
+- JSON, CSV and Excel output files.
+
+The final dataset was checked for missing values and duplicate records.
+
+## Output Files
+
+- `books.json` – JSON version of the scraped dataset.
+- `books.csv` – CSV version of the scraped dataset.
+- `books.xlsx` – Excel version of the scraped dataset.
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR-GITHUB-REPOSITORY-URL
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd books_scraper
+```
+
+### 3. Install the required libraries
+
+```bash
+pip install scrapy pandas openpyxl
+```
+
+### 4. Run the spider
+
+```bash
+scrapy crawl books -O books.json
+```
+
+### 5. Export to CSV and Excel
+
+```bash
+python -c "import pandas as pd; df=pd.read_json('books.json'); df.to_csv('books.csv',index=False); df.to_excel('books.xlsx',index=False)"
+```
+
+## Key Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building web spiders with Scrapy.
+- Extracting structured information using CSS selectors.
+- Implementing pagination.
+- Following links between catalogue and individual product pages.
+- Understanding Scrapy requests, responses and callbacks.
+- Exporting scraped data into JSON, CSV and Excel formats.
+- Performing basic data quality checks.
+
+## Data Source
+
+[Books to Scrape](https://books.toscrape.com/)
+
+This website is intended for practising web scraping techniques.
+
+---
+
+**Project Category:** Web Scraping | Python | Scrapy | Data Extraction
+
+**Author:** Chisom Ilozuluike
+
+
+# Quotes and Authors Web Scraper Using Scrapy
+
+## Project Overview
+
+The Quotes and Authors Web Scraper is a Python-based web scraping project built using the Scrapy framework.
+
+The project extracts quotes, author names and associated tags from [Quotes to Scrape](https://quotes.toscrape.com/), a website designed for practising web scraping techniques.
+
+The spider navigates through multiple pages, collects structured information and exports the scraped results into JSON and CSV formats.
+
+A total of **100 quotes across 10 pages** were successfully extracted.
+
+## Project Objectives
+
+- Build a web scraper using the Scrapy framework.
+- Extract quotes, authors and associated tags from a website.
+- Implement pagination to navigate multiple pages.
+- Understand Scrapy spiders, requests, responses and CSS selectors.
+- Export scraped data into JSON and CSV formats.
+
+## Tools and Technologies
+
+- **Python:** Main programming language.
+- **Scrapy:** Framework used for web scraping and crawling.
+- **CSS Selectors:** Used to locate and extract HTML elements.
+- **JSON:** Used to store structured scraped data.
+- **CSV:** Used to store tabular scraped data.
+- **Anaconda Prompt:** Used to manage the Python environment and execute the project.
+
+## Dataset Description
+
+The scraper extracted 100 records containing three main fields:
+
+| Column | Description |
+|---|---|
+| Quote | The text of each quote. |
+| Author | The name of the person associated with the quote. |
+| Tags | Tags associated with each quote. |
+
+## Web Scraping Process
+
+1. Created a Scrapy project using the Scrapy command-line interface.
+2. Generated a spider to crawl the target website.
+3. Configured the starting URL and allowed domain.
+4. Used CSS selectors to identify quote containers and extract quote text, author names and tags.
+5. Implemented pagination using the website's Next Page link.
+6. Used Scrapy's `response.follow()` method to navigate between pages.
+7. Used `yield` to return extracted records to Scrapy.
+8. Exported the scraped results into JSON and CSV files.
+
+## Project Results
+
+The scraper successfully extracted:
+
+- **100** quotes.
+- **10** catalogue pages.
+- Author names associated with each quote.
+- Tags associated with each quote.
+
+The extracted data was successfully exported into two formats.
+
+## Output Files
+
+- `quotes.json` – JSON version of the scraped dataset.
+- `quotes.csv` – CSV version of the scraped dataset.
+
+## Project Structure
+
+```text
+quotes_scraper/
+│
+├── scrapy.cfg
+├── quotes.json
+├── quotes.csv
+│
+└── quotes_scraper/
+    ├── __init__.py
+    ├── items.py
+    ├── middlewares.py
+    ├── pipelines.py
+    ├── settings.py
+    │
+    └── spiders/
+        ├── __init__.py
+        └── quotes.py
+```
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR-GITHUB-REPOSITORY-URL
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd quotes_scraper
+```
+
+### 3. Install Scrapy
+
+```bash
+pip install scrapy
+```
+
+### 4. Run the spider and export to JSON
+
+```bash
+scrapy crawl quotes -O quotes.json
+```
+
+### 5. Export to CSV
+
+```bash
+scrapy crawl quotes -O quotes.csv
+```
+
+**Note:** The `-O` option overwrites an existing output file, while `-o` appends to an existing file.
+
+## Key Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building web spiders using Scrapy.
+- Extracting structured information using CSS selectors.
+- Understanding Scrapy requests and responses.
+- Implementing pagination to crawl multiple website pages.
+- Extracting multiple values, including tags, using `getall()`.
+- Exporting scraped data into JSON and CSV formats.
+- Organising web scraping projects using a structured Python framework.
+
+## Data Source
+
+[Quotes to Scrape](https://quotes.toscrape.com/)
+
+This website is designed for practising web scraping techniques.
+
+---
+
+**Project Category:** Web Scraping | Python | Scrapy | Data Extraction
+
+**Author:** Chisom Ilozuluike
