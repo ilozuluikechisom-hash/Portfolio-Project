@@ -931,3 +931,129 @@ Through this project, I gained practical experience in:
 
 **Author:** Chisom Ilozuluike  
 **Project:** Python Web Scraping – Project 2
+
+
+# Job Listings Web Scraper Using Python and BeautifulSoup
+
+## Project Overview
+
+The Job Listings Web Scraper is a Python-based web scraping project that extracts job information from [Fake Python Job Listings](https://realpython.github.io/fake-jobs/).
+
+The project uses Requests and BeautifulSoup to collect job listing information from the website and retrieve detailed job descriptions from individual job pages.
+
+The extracted information is organised into a structured dataset using Pandas and exported into CSV, JSON and Excel formats.
+
+## Project Objectives
+
+- Scrape job listings from a website using Python.
+- Extract relevant information from individual job cards.
+- Navigate individual job detail pages to retrieve complete descriptions.
+- Practise handling multiple HTTP requests efficiently.
+- Clean and organise scraped information into a structured DataFrame.
+- Export the final dataset into multiple file formats.
+
+## Tools and Technologies
+
+- **Python:** Main programming language.
+- **Requests:** Sends HTTP requests to retrieve website content.
+- **BeautifulSoup:** Parses HTML and extracts relevant information.
+- **Pandas:** Organises and manages the extracted data.
+- **Concurrent.futures:** Handles multiple job description requests concurrently.
+- **Jupyter Notebook:** Environment used to develop and execute the project.
+
+## Dataset Description
+
+The project successfully extracted 100 job listings containing six columns:
+
+| Column | Description |
+|---|---|
+| Job Title | Title of the advertised position. |
+| Company | Name of the hiring company. |
+| Location | Location of the job. |
+| Date Posted | Date the job was published. |
+| Apply Link | URL of the individual job page. |
+| Job Description | Detailed description of the advertised position. |
+
+## Data Extraction Process
+
+1. Sent an HTTP request to the job listings website using Requests.
+2. Parsed the HTML content using BeautifulSoup.
+3. Extracted job titles, company names, locations, posting dates and individual job links.
+4. Visited individual job pages to retrieve job descriptions.
+5. Used concurrent requests to retrieve multiple descriptions efficiently.
+6. Organised the extracted information into a Pandas DataFrame.
+7. Checked the dataset for missing values and duplicate records.
+8. Exported the completed dataset into CSV, JSON and Excel formats.
+
+## Project Results
+
+The scraper successfully extracted:
+
+- **100** job listings.
+- **100** job descriptions.
+- **6** structured dataset columns.
+- **0** failed job description requests.
+
+The final dataset was successfully exported into three formats.
+
+## Output Files
+
+- `job_listings.csv` – CSV version of the scraped dataset.
+- `job_listings.json` – JSON version of the scraped dataset.
+- `job_listings.xlsx` – Excel version of the scraped dataset.
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR-GITHUB-REPOSITORY-URL
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd YOUR-PROJECT-FOLDER
+```
+
+### 3. Install the required libraries
+
+```bash
+pip install requests beautifulsoup4 pandas openpyxl
+```
+
+### 4. Open Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+### 5. Open the project notebook
+
+Open `Project_3_Job_Listings_Web_Scraper.ipynb` and run the notebook cells in order.
+
+The output files will be generated in the notebook's working directory.
+
+## Key Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Web scraping with Python and BeautifulSoup.
+- Sending and managing HTTP requests.
+- Extracting information from HTML elements.
+- Scraping data across individual web pages.
+- Using concurrent requests to improve extraction efficiency.
+- Data organisation and cleaning with Pandas.
+- Exporting structured datasets into CSV, JSON and Excel formats.
+
+## Data Source
+
+Website: [Fake Python Job Listings](https://realpython.github.io/fake-jobs/)
+
+This website is designed for practising web scraping techniques.
+
+---
+
+**Project Category:** Web Scraping | Python | Data Extraction | Data Cleaning
+
+**Author:** Chisom Ilozuluike
