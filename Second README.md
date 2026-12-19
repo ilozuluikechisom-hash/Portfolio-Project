@@ -1330,3 +1330,155 @@ This website is designed for practising web scraping techniques.
 **Project Category:** Web Scraping | Python | Scrapy | Data Extraction
 
 **Author:** Chisom Ilozuluike
+
+# E-commerce Laptop Scraper Using Selenium
+
+## Project Overview
+
+This project is a web scraping solution built with Python and Selenium to extract laptop product information from the Web Scraper Test E-commerce website.
+
+The project demonstrates how Selenium can automate browser interactions, navigate through multiple product pages, and extract information from dynamically loaded web content.
+
+## Project Objectives
+
+- Automate browser interactions using Selenium.
+- Navigate through multiple product listing pages.
+- Extract product information from website HTML elements.
+- Handle pagination automatically.
+- Clean and organize extracted data.
+- Export scraped data into different file formats.
+
+## Technologies Used
+
+- Python
+- Selenium
+- Pandas
+- Chrome WebDriver
+
+## Website
+
+[Web Scraper Test – E-commerce Laptops](https://www.webscraper.io/test-sites/e-commerce/ajax/computers/laptops)
+
+## Data Extracted
+
+The scraper collected the following information:
+
+- Product Name
+- Price
+- Description
+- Reviews
+- Rating
+- Product URL
+- Website Category
+
+## Key Features
+
+1. **Browser Automation:** Used Selenium WebDriver to launch and control Google Chrome.
+2. **Dynamic Content Extraction:** Retrieved product information from dynamically loaded website content.
+3. **Pagination:** Automated navigation through 20 product listing pages.
+4. **Data Cleaning:** Checked for missing values and duplicate records.
+5. **Rating Extraction:** Extracted product ratings by counting star-rating HTML elements.
+6. **Data Export:** Saved the collected dataset in CSV, JSON, and Excel formats.
+
+## Project Results
+
+- Total products scraped: 117
+- Total pages processed: 20
+- Missing values: 0
+- Duplicate records: 0
+- Unique products: 117
+
+## Key Learning Outcomes
+
+- Understanding Selenium WebDriver.
+- Locating HTML elements using Selenium.
+- Automating pagination and browser interactions.
+- Extracting information from dynamic websites.
+- Cleaning and validating scraped datasets.
+- Exporting structured data using Pandas.
+
+## Conclusion
+
+This project strengthened my understanding of browser automation and dynamic web scraping, particularly the use of Selenium to interact with websites that require browser-based navigation.
+
+**Author:** Ilozuluike Chisom Stephanie
+
+
+# Infinite Scroll Web Scraper Using Selenium
+
+## Project Overview
+
+This project explores automated web scraping from an infinite-scroll webpage using Python and Selenium.
+
+Unlike traditional websites with numbered pagination, infinite-scroll websites dynamically load additional content as users scroll down the page.
+
+The project demonstrates how Selenium can simulate scrolling, detect dynamically loaded content, extract information, and organize the results into structured datasets.
+
+## Project Objectives
+
+- Understand how infinite scrolling works.
+- Automate webpage scrolling using Selenium.
+- Identify and locate dynamic HTML elements.
+- Extract timestamps and corresponding text content.
+- Prevent duplicate records.
+- Structure and export scraped data.
+
+## Website
+
+[ExpandTesting – Infinite Scroll](https://practice.expandtesting.com/infinite-scroll)
+
+## Technologies Used
+
+- Python
+- Selenium
+- Pandas
+- Chrome WebDriver
+- Regular Expressions
+
+## Data Extracted
+
+The scraper collects:
+
+- Timestamp
+- Generated Text Content
+
+## Key Features
+
+1. **Browser Automation:** Opens and controls Google Chrome using Selenium WebDriver.
+2. **HTML Inspection:** Identifies the content container and individual content blocks.
+3. **Automated Scrolling:** Uses JavaScript execution through Selenium to scroll to the bottom of the webpage.
+4. **Dynamic Content Loading:** Allows time for additional content to load after scrolling.
+5. **Data Extraction:** Retrieves timestamps and their corresponding text paragraphs.
+6. **Duplicate Prevention:** Uses a Python set to prevent repeated timestamps from being stored.
+7. **Data Structuring:** Converts extracted records into a Pandas DataFrame.
+8. **Data Export:** Exports the resulting dataset into CSV and Excel formats.
+
+## Project Workflow
+
+1. Launch the browser.
+2. Navigate to the infinite-scroll webpage.
+3. Inspect the HTML structure.
+4. Locate the content container.
+5. Extract the available content.
+6. Scroll automatically to trigger additional content loading.
+7. Repeat extraction while checking for duplicate records.
+8. Convert the collected records into a DataFrame.
+9. Export the dataset.
+
+## Key Learning Outcomes
+
+- Understanding infinite-scroll websites.
+- Using Selenium to execute JavaScript.
+- Automating scrolling and browser interactions.
+- Locating nested HTML elements.
+- Extracting dynamically generated content.
+- Using regular expressions to extract timestamps.
+- Managing duplicate records.
+- Using Pandas to structure and export data.
+
+## Conclusion
+
+This project provided practical experience with infinite-scroll scraping and demonstrated how browser automation can be used to extract information from websites that dynamically load content as users interact with them.
+
+**Author:** Ilozuluike Chisom Stephanie
+
