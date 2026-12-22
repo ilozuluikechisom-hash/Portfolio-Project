@@ -1,4 +1,4 @@
- 
+<img width="548" height="318" alt="image" src="https://github.com/user-attachments/assets/7ce000fa-0241-4f6f-ac13-eb3e5c65a381" /> 
 # Video Games Sales Analysis (EDA)
 
 ## Project Overview
@@ -1481,4 +1481,112 @@ The scraper collects:
 This project provided practical experience with infinite-scroll scraping and demonstrated how browser automation can be used to extract information from websites that dynamically load content as users interact with them.
 
 **Author:** Ilozuluike Chisom Stephanie
+
+
+# Global Healthcare Indicators Analysis
+
+## Project Overview
+
+The **Global Healthcare Indicators Analysis** is a data analytics project that explores the relationship between life expectancy and current health expenditure across four African countries: Nigeria, Ghana, Kenya, and South Africa.
+
+The project uses data retrieved from the **World Bank API** and analyzes trends from 2015 to 2024 using Python.
+
+## Project Objectives
+
+- Retrieve healthcare indicators from the World Bank API.
+- Analyze life expectancy trends across selected African countries.
+- Examine current health expenditure as a percentage of GDP.
+- Compare healthcare indicators across countries.
+- Explore the relationship between healthcare expenditure and life expectancy.
+- Export cleaned and combined datasets for further analysis.
+
+## Countries Covered
+
+| Country | Country Code |
+|---|---|
+| Nigeria | NGA |
+| Ghana | GHA |
+| Kenya | KEN |
+| South Africa | ZAF |
+
+## Indicators Analyzed
+
+1. **Life expectancy at birth (years)**  
+   World Bank Indicator Code: `SP.DYN.LE00.IN`
+
+2. **Current health expenditure (% of GDP)**  
+   World Bank Indicator Code: `SH.XPD.CHEX.GD.ZS`
+
+## Tools and Technologies
+
+- Python
+- Requests
+- Pandas
+- Matplotlib
+- Microsoft Excel
+- Postman
+- World Bank API
+
+## Methodology
+
+1. Used Postman to test the World Bank API endpoints.
+2. Retrieved indicator data programmatically using Python Requests.
+3. Converted the API responses into Pandas DataFrames.
+4. Cleaned and organized the datasets.
+5. Merged the life expectancy and health expenditure datasets using country and year.
+6. Performed descriptive analysis and correlation analysis.
+7. Created visualizations using Matplotlib.
+8. Exported the final combined dataset to CSV and Excel.
+
+## Key Findings
+
+- South Africa recorded the highest average life expectancy among the four countries during the period analyzed, at approximately 65.11 years.
+- Nigeria recorded the lowest average life expectancy, at approximately 53.19 years.
+- South Africa had the highest average current health expenditure as a percentage of GDP among the four countries, at approximately 8.42%.
+- Nigeria's average current health expenditure was approximately 3.66% of GDP.
+- The correlation coefficient between life expectancy and current health expenditure was approximately **0.4543**, indicating a moderate positive relationship in the available observations.
+
+These findings describe associations in the dataset and do not establish that healthcare expenditure directly causes changes in life expectancy.
+
+## Data Limitations
+
+The World Bank API returned missing values for current health expenditure for all four countries in 2024.
+
+These values were retained as missing rather than replaced with zero. Consequently, the correlation analysis used the 36 available observations from 2015 to 2023.
+
+## Project Files
+
+- `healthcare_api_analysis.py` – Python script used to retrieve, process, analyze, and visualize the data.
+- `healthcare_data.csv` – Exported life expectancy dataset.
+- `healthcare_data.xlsx` – Excel version of the life expectancy dataset.
+- `global_healthcare_indicators.csv` – Final combined dataset in CSV format.
+- `global_healthcare_indicators.xlsx` – Final combined dataset in Excel format.
+- `life_expectancy_comparison.png` – Life expectancy comparison visualization.
+- `health_expenditure_vs_life_expectancy.png` – Scatter plot showing the relationship between healthcare expenditure and life expectancy.
+
+## Data Source
+
+World Bank Open Data API: https://api.worldbank.org/
+
+## How to Run the Project
+
+1. Clone or download this repository.
+2. Install the required Python libraries:
+
+   ```bash
+   pip install requests pandas matplotlib openpyxl
+   ```
+
+3. Open the project directory.
+4. Run the Python script:
+
+   ```bash
+   python healthcare_api_analysis.py
+   ```
+
+## Conclusion
+
+This project demonstrates how public health data can be retrieved through APIs, processed using Python, and analyzed to identify patterns across countries.
+
+It also highlights the importance of data availability and careful interpretation when examining relationships between healthcare spending and population health outcomes.
 
