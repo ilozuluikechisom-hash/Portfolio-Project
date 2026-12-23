@@ -1590,3 +1590,198 @@ This project demonstrates how public health data can be retrieved through APIs, 
 
 It also highlights the importance of data availability and careful interpretation when examining relationships between healthcare spending and population health outcomes.
 
+
+
+
+# Pharmaceutical Data Analysis Using the openFDA API
+
+## Project Overview
+
+The **Pharmaceutical Data Analysis Project** is a data analytics project that retrieves pharmaceutical product information from the US Food and Drug Administration's (FDA) openFDA Drug National Drug Code (NDC) API.
+
+The project uses Python to collect, clean, process, analyze, and visualize pharmaceutical product records. It explores product classifications, dosage forms, pharmaceutical labelers, routes of administration, and marketing categories.
+
+A sample of 100 pharmaceutical product records was retrieved through the API and analyzed using Python.
+
+## Project Objectives
+
+- Retrieve pharmaceutical product records through a REST API.
+- Understand and process JSON API responses.
+- Clean and prepare pharmaceutical data for analysis.
+- Examine pharmaceutical product type distributions.
+- Identify commonly listed dosage forms.
+- Explore pharmaceutical labelers and routes of administration.
+- Analyze marketing categories.
+- Create visualizations to communicate findings.
+- Export processed datasets for further analysis.
+
+## Tools and Technologies
+
+- **Python:** Main programming language.
+- **Requests:** API data retrieval.
+- **Pandas:** Data manipulation and analysis.
+- **Matplotlib:** Data visualization.
+- **Postman:** API endpoint testing.
+- **Jupyter/Anaconda Environment:** Python development environment.
+- **Excel and CSV:** Data storage and export formats.
+
+## Data Source
+
+**API:** openFDA Drug NDC API
+
+**Endpoint:** https://api.fda.gov/drug/ndc.json?limit=100
+
+The API provides information from the FDA's National Drug Code Directory, including product names, labelers, dosage forms, routes, and marketing information.
+
+The dataset used in this project contains 100 retrieved records.
+
+**Important:** NDC Directory inclusion or assignment does not mean that a product is FDA-approved. The dataset represents US drug listing information and does not establish registration or authorization for sale in Nigeria.
+
+## Project Methodology
+
+### 1. API Data Retrieval
+
+- Connected to the openFDA Drug NDC API using Python Requests.
+- Tested the API endpoint using Postman.
+- Retrieved 100 pharmaceutical product records.
+- Converted the JSON response into a Pandas DataFrame.
+
+### 2. Data Exploration
+
+Examined the dataset's structure, column names, data types, and missing values.
+
+The original dataset contained 22 columns, including:
+
+- Product NDC
+- Generic name
+- Brand name
+- Labeler name
+- Active ingredients
+- Dosage form
+- Route
+- Product type
+- Marketing category
+- Marketing start date
+- Marketing end date
+
+### 3. Data Cleaning
+
+Selected 10 relevant columns for the analysis.
+
+Handled missing values in the brand name, route, and marketing end date columns by replacing them with "Not specified".
+
+The resulting analysis dataset contained:
+
+- 100 records
+- 10 selected columns
+- 0 missing values in the selected columns
+
+The original retrieved dataset was preserved.
+
+### 4. Data Analysis
+
+The project explored the following areas:
+
+- Pharmaceutical product type distribution.
+- Dosage form distribution.
+- Top 10 pharmaceutical labelers.
+- Route of administration distribution.
+- Marketing category distribution.
+
+### 5. Data Visualization
+
+Matplotlib was used to create charts illustrating:
+
+- Pharmaceutical product type distribution.
+- Top 10 dosage forms.
+- Top 10 pharmaceutical labelers.
+- Route of administration distribution.
+
+### 6. Data Export
+
+The cleaned dataset and analysis results were exported into CSV and Excel formats for further use.
+
+## Key Findings
+
+The product type analysis produced the following distribution:
+
+| Product Type | Number of Records | Percentage |
+|---|---:|---:|
+| Human OTC Drug | 73 | 73% |
+| Human Prescription Drug | 18 | 18% |
+| Drug for Further Processing | 5 | 5% |
+| Bulk Ingredient | 3 | 3% |
+| Plasma Derivative | 1 | 1% |
+| **Total** | **100** | **100%** |
+
+**Key observation:** Human OTC drugs represented the largest category, accounting for 73% of the retrieved records, followed by human prescription drugs at 18%.
+
+These findings describe the retrieved sample only and should not be generalized to the entire pharmaceutical market.
+
+## Project Files
+
+| File | Description |
+|---|---|
+| `pharmaceutical_data_analysis.py` | Main Python analysis script |
+| `pharmaceutical_products_cleaned.csv` | Cleaned pharmaceutical dataset |
+| `pharmaceutical_products_cleaned.xlsx` | Cleaned dataset in Excel format |
+| `product_type_distribution.csv` | Product type analysis |
+| `dosage_form_distribution.csv` | Dosage form analysis |
+| `top_10_labelers.csv` | Top labelers analysis |
+| `route_distribution.csv` | Route distribution analysis |
+| `marketing_category_distribution.csv` | Marketing category analysis |
+| `product_type_distribution.png` | Product type visualization |
+| `dosage_form_distribution.png` | Dosage form visualization |
+| `top_10_labelers.png` | Labeler visualization |
+| `route_distribution.png` | Route visualization |
+
+## How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd pharmaceutical_data_analysis
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install requests pandas matplotlib openpyxl
+```
+
+### 4. Run the Python Script
+
+```bash
+python pharmaceutical_data_analysis.py
+```
+
+The script retrieves the API data, performs the analysis, exports the datasets, and generates visualizations.
+
+## Limitations
+
+- The analysis is based on a sample of 100 API records.
+- Findings may differ when retrieving a larger or different sample.
+- Some API fields contain missing values.
+- Missing information was retained as "Not specified" rather than treated as confirmed product characteristics.
+- The dataset represents US FDA NDC Directory listing information, not Nigerian pharmaceutical registration data.
+- The project does not evaluate drug effectiveness, safety, or clinical outcomes.
+
+## Conclusion
+
+This project demonstrates how API integration can support pharmaceutical data exploration and analysis.
+
+By combining Python Requests, Pandas, and Matplotlib, pharmaceutical product information was retrieved, cleaned, analyzed, visualized, and exported into reusable formats.
+
+The project strengthened practical skills in API integration, JSON processing, data cleaning, exploratory data analysis, and data visualization.
+
+---
+
+**Project Category:** API Data Analytics / Pharmaceutical Data Analysis  
+**Data Source:** US FDA openFDA Drug NDC API  
+**Tools:** Python, Requests, Pandas, Matplotlib, Postman, Excel
