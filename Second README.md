@@ -1785,3 +1785,205 @@ The project strengthened practical skills in API integration, JSON processing, d
 **Project Category:** API Data Analytics / Pharmaceutical Data Analysis  
 **Data Source:** US FDA openFDA Drug NDC API  
 **Tools:** Python, Requests, Pandas, Matplotlib, Postman, Excel
+
+# End-to-End E-Commerce Data Pipeline Using Python
+
+## Project Overview
+
+The E-Commerce Data Pipeline is a Python-based data engineering project designed to demonstrate how product information can be collected from an e-commerce website, cleaned, transformed, analyzed, and stored in different formats.
+
+The project implements an Extract, Transform, and Load (ETL) workflow, combining web scraping techniques with data processing and database storage.
+
+The objective is to simulate a practical data pipeline that transforms raw website information into structured datasets suitable for further analysis.
+
+## Project Objectives
+
+- Extract product information from an e-commerce website.
+- Understand HTML parsing and web scraping using Python.
+- Clean and transform raw product records using Pandas.
+- Handle missing values, duplicates, and inconsistent data types.
+- Perform basic exploratory analysis on the extracted products.
+- Store processed data in CSV, Excel, and SQLite formats.
+- Implement logging to monitor pipeline execution.
+- Explore opportunities for automating recurring pipeline runs.
+
+## Tools and Technologies
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Requests | Retrieving webpage content |
+| BeautifulSoup | Parsing HTML and extracting product information |
+| Pandas | Data cleaning, transformation, and analysis |
+| SQLite | Relational database storage |
+| Openpyxl | Excel file generation |
+| Logging | Recording pipeline activities |
+| Anaconda Prompt | Python environment and execution |
+
+## Data Source
+
+Website: https://webscraper.io/test-sites/e-commerce/allinone
+
+The project uses the Web Scraper e-commerce demonstration website as its data source.
+
+Product information targeted for extraction includes:
+
+- Product name
+- Price
+- Description
+- Rating
+- Number of reviews
+- Product category
+- Product URL
+- Scraping timestamp
+
+## Project Workflow
+
+### 1. Data Extraction
+
+The extraction stage retrieves product information from the selected e-commerce website.
+
+Python Requests is used to send HTTP requests and retrieve webpage HTML.
+
+BeautifulSoup is then used to parse the HTML structure and locate product information through HTML elements and CSS selectors.
+
+The extracted records are organized into a Pandas DataFrame and exported as a raw CSV file.
+
+### 2. Data Cleaning and Transformation
+
+The raw dataset is processed using Pandas.
+
+The cleaning operations include:
+
+- Removing unnecessary spaces from text fields.
+- Converting product prices into numeric values.
+- Converting ratings into numeric values.
+- Extracting numerical review counts.
+- Handling missing optional values.
+- Removing records with missing essential information.
+- Identifying and removing duplicate product URLs.
+- Resetting the DataFrame index after cleaning.
+
+The objective is to produce a consistent and structured dataset for analysis and storage.
+
+### 3. Data Analysis
+
+Basic exploratory analysis is performed to understand the extracted product information.
+
+The analysis includes:
+
+- Total number of products collected.
+- Product distribution by category.
+- Average product price by category.
+- Average product rating.
+
+These summaries provide an initial understanding of the collected e-commerce data.
+
+### 4. Data Storage
+
+The cleaned dataset is stored in multiple formats.
+
+CSV: Provides a portable format for data exchange and further analysis.
+
+Excel: Allows users to inspect and review the processed dataset in spreadsheet software.
+
+SQLite: Stores the structured product records in a relational database for querying and future analysis.
+
+### 5. Logging and Pipeline Execution
+
+Python logging is used to record important pipeline activities, including extraction progress, cleaning completion, storage operations, and errors.
+
+The pipeline is executed through a central function that coordinates the extraction, transformation, analysis, and loading stages.
+
+Recurring execution can be scheduled using Windows Task Scheduler as an additional automation step.
+
+## Project Structure
+
+```text
+ecommerce_data_pipeline/
+│
+├── ecommerce_pipeline.py
+│
+├── data/
+│   ├── raw_products.csv
+│   ├── cleaned_products.csv
+│   ├── cleaned_products.xlsx
+│   └── ecommerce_database.db
+│
+└── logs/
+    └── pipeline.log
+```
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate into the project directory:
+
+```bash
+cd ecommerce_data_pipeline
+```
+
+Install the required libraries:
+
+```bash
+pip install requests beautifulsoup4 pandas openpyxl
+```
+
+Run the pipeline:
+
+```bash
+python ecommerce_pipeline.py
+```
+
+## Expected Outputs
+
+After successful execution, the pipeline generates:
+
+- Raw product dataset in CSV format.
+- Cleaned product dataset in CSV format.
+- Cleaned product dataset in Excel format.
+- SQLite database containing the cleaned product records.
+- Execution log documenting pipeline activities.
+
+## Key Learning Outcomes
+
+Through this project, I strengthened my practical understanding of:
+
+- Web scraping and HTML parsing.
+- HTTP requests and webpage retrieval.
+- Data extraction from multiple product categories.
+- Data cleaning and transformation with Pandas.
+- Handling missing values and duplicate records.
+- Basic exploratory data analysis.
+- Relational database storage using SQLite.
+- Logging and error handling in Python.
+- ETL pipeline design and execution.
+
+## Limitations and Future Improvements
+
+The project uses a demonstration e-commerce website, so the extracted information is limited to the available website content.
+
+The scraping process depends on the website's HTML structure. Changes to its layout may require adjustments to the CSS selectors.
+
+Possible future improvements include:
+
+- Adding more product categories and data sources.
+- Implementing more robust pagination handling.
+- Introducing automated data validation.
+- Preserving historical product prices across pipeline runs.
+- Implementing scheduled automation.
+- Developing a dashboard to monitor product information and price trends.
+- Expanding storage capabilities using PostgreSQL or another database system.
+
+## Conclusion
+
+This project demonstrates how web scraping, data cleaning, transformation, analysis, and storage can be combined into a single data pipeline.
+
+It provided practical experience in building an ETL workflow with Python and understanding how raw information collected from websites can be transformed into structured data for further analysis.
+
+**Tools:** Python | Requests | BeautifulSoup | Pandas | SQLite | CSV | Excel
