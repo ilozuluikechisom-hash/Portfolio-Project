@@ -1919,7 +1919,7 @@ ecommerce_data_pipeline/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+(https://github.com/ilozuluikechisom-hash/Portfolio-Project)
 ```
 
 Navigate into the project directory:
