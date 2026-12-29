@@ -116,6 +116,13 @@ Analysed restaurant performance, sales patterns, customer metrics, ratings and c
 
 ---
 
+## Data Engineering & Healthcare Data Analysis
+
+| Project | Focus | Tools | Project files |
+|---|---|---|---|
+| E-commerce Data Pipeline | Extract, clean, analyse and load product data into CSV, Excel and SQLite | Python, Requests, BeautifulSoup, Pandas, SQLite | [Project README](projects/data-engineering/ecommerce-data-pipeline/) · [Source code](projects/data-engineering/ecommerce-data-pipeline/ecommerce_pipeline.py) |
+| Pharmaceutical Data Analysis | Explore a 100-record openFDA NDC sample and visualise product, dosage-form, labeler and route distributions | Python, Requests, Pandas, Matplotlib, openFDA | [Project README](projects/healthcare/pharmaceutical-data-analysis/) · [Source code](projects/healthcare/pharmaceutical-data-analysis/pharmaceutical_data_analysis.py) |
+
 ## Web Scraping & Browser Automation
 
 A collection of Python projects demonstrating structured data extraction, HTML parsing and browser automation.
