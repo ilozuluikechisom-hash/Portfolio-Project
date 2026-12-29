@@ -16,6 +16,10 @@ The included execution log records a successful run that extracted and cleaned *
 ## Tools
 Python, Requests, BeautifulSoup, Pandas, SQLite, logging, pathlib.
 
+## Generated outputs
+
+Running the pipeline creates `data/raw_products.csv`, `data/cleaned_products.csv`, `data/cleaned_products.xlsx` and `data/ecommerce_database.db`, plus `logs/pipeline.log`. These runtime outputs are generated locally and are not committed in this project folder.
+
 ## Run locally
 ```bash
 python -m pip install -r requirements.txt
