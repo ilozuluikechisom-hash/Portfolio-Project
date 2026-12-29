@@ -6,7 +6,7 @@ I build practical analytics projects that turn raw data into structured analysis
 
 My academic background is in Clinical Physiology. It has strengthened my interest in evidence-based thinking, structured problem-solving and using data to understand real-world questions.
 
-**[Explore featured projects](#featured-projects) · [Browse the full project catalogue](docs/PROJECT-CATALOG.md) · [View web scraping projects](docs/WEB-SCRAPING-PROJECTS.md)**
+**[Explore featured projects](#featured-projects) · [Browse the full project catalogue](docs/PROJECT-CATALOG.md) · [View web scraping projects](docs/WEB-SCRAPING-PROJECTS.md) · [Explore SQL projects](docs/SQL-ANALYSIS-PROJECTS.md)**
 
 ---
 
@@ -144,6 +144,8 @@ The completed Books to Scrape exercise contains 1,000 records exported to JSON, 
 For extended project descriptions, objectives, analytical approaches, dashboard features, findings and learning notes, see the **[Detailed Project Catalogue](docs/PROJECT-CATALOG.md)**.
 
 For the web scraping and browser automation collection, see the **[Web Scraping Project Guide](docs/WEB-SCRAPING-PROJECTS.md)**.
+
+For the SQL analysis scripts, techniques and execution cautions, see the **[SQL Analysis Project Guide](docs/SQL-ANALYSIS-PROJECTS.md)**.
 
 ## Repository Guide
 
