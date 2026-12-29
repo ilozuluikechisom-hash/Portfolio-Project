@@ -49,7 +49,7 @@ Explored appointment activity, patient characteristics, appointment outcomes and
 
 Explored a diabetes patient dataset, including data quality checks, null-value handling and categorical data review.
 
-[View SQL analysis](Diabetic%20Dataset.sql)
+[Project README](projects/sql/diabetes-patient-data-analysis/) · [View SQL analysis](Diabetic%20Dataset.sql)
 
 ### 4. COVID-19 Dashboard
 **Tableau · Public Health Data Visualization**
@@ -77,7 +77,7 @@ Explored workforce composition and employee attrition patterns through dashboard
 
 Practised data-cleaning workflows on housing records, including standardisation and preparation for analysis.
 
-[View dataset](Nashville%20Housing%20Data%20for%20Data%20Cleaning.csv) · [View SQL script](alex%20first%20portfolio%20project.sql)
+[View dataset](Nashville%20Housing%20Data%20for%20Data%20Cleaning.csv) · [Project README](projects/sql/covid-19-data-exploration/) · [View SQL script](alex%20first%20portfolio%20project.sql)
 
 ### 8. Virat Kohli — Career Performance
 **Power BI · Sports Analytics**
@@ -122,11 +122,11 @@ A collection of Python projects demonstrating structured data extraction, HTML p
 
 | Project | Tools | Project files |
 |---|---|---|
-| Quotes Web Scraper | Python, Requests, BeautifulSoup, Pandas | [ZIP archive](Project%201%20-%20Quotes%20Web%20Scraper.zip) |
-| Book Catalogue Scraper | Python, Requests, BeautifulSoup, Pandas | [ZIP archive](Project_2_Book_Catalogue_Web_Scraper.zip) |
-| Job Listings Scraper | Python, Requests, BeautifulSoup, Pandas | [ZIP archive](Project_3_Job_Listings_Web_Scraper.zip) |
-| E-commerce Scraper | Python, Selenium | [ZIP archive](selenium_ecommerce_scraper.zip) |
-| Infinite Scroll Scraper | Python, Selenium | [ZIP archive](selenium_infinite_scroll_scraper.zip) |
+| Quotes Web Scraper | Python, Requests, BeautifulSoup, Pandas | [Project README](projects/web-scraping/quotes-scraper/) · [ZIP archive](Project%201%20-%20Quotes%20Web%20Scraper.zip) |
+| Book Catalogue Scraper | Python, Requests, BeautifulSoup, Pandas | [Project README](projects/web-scraping/book-catalogue-scraper/) · [ZIP archive](Project_2_Book_Catalogue_Web_Scraper.zip) |
+| Job Listings Scraper | Python, Requests, BeautifulSoup, Pandas | [Project README](projects/web-scraping/job-listings-scraper/) · [ZIP archive](Project_3_Job_Listings_Web_Scraper.zip) |
+| E-commerce Scraper | Python, Selenium | [Project README](projects/web-scraping/selenium-ecommerce-scraper/) · [ZIP archive](selenium_ecommerce_scraper.zip) |
+| Infinite Scroll Scraper | Python, Selenium | [Project README](projects/web-scraping/selenium-infinite-scroll-scraper/) · [ZIP archive](selenium_infinite_scroll_scraper.zip) |
 
 The completed Books to Scrape exercise contains 1,000 records exported to JSON, CSV and Excel. The job listings scraper collected 100 listings and descriptions, with six fields and CSV, JSON and Excel exports.
 
